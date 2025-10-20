@@ -12,7 +12,7 @@ A complete appointment scheduling system built with Laravel backend API and Vue.
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/darmis/test-booking-app.git
    cd test-booking-app
    ```
 
